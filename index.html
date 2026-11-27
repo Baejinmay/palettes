@@ -67,7 +67,7 @@ main.onclick = e => {
   }
 };
 zoom.onclick = () => zoom.classList.remove("Open");
-document.onkeydown = e => {e.key === "Escape") zoom.classList.remove("Open"); };
+document.onkeydown = e => {if (e.key === "Escape") zoom.classList.remove("Open"); };
 
 </script>
 </body>
