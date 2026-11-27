@@ -1,10 +1,10 @@
-# BBCF Palettes
+# Palettes
 
 Baejinmay's palettes folder page, cause I am too lazy and the idea peaked my interest(It's barebones but it works).
 
 ## Browse the gallery
 
-**https://Baejinmay.github.io/bbcf-palettes/**
+**https://baejinmay.github.io/palettes/**
 
 - Pick a character from the tabs at the top(not all character are in this since I ain't ever gonna do a palette for some "Arakune")
 - You'll see a preview of how the palette looks.
